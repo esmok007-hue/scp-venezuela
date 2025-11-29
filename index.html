@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<!-- saved from url=(0070)file:///C:/Users/Akatsuki/Downloads/deepseek_html_20251129_6d1db6.html -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundación SCP - División Venezuela</title>
+    <style>
+        :root {
+            --scp-black: #0a0a0a;
+            --scp-dark: #1a1a1a;
+            --scp-red: #8b0000;
+            --scp-gray: #333333;
+            --scp-light: #cccccc;
+            --venezuela-yellow: #FFCC00;
+            --venezuela-blue: #00247D;
+            --venezuela-red: #CF142B;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Courier New', monospace;
+        }
+        
+        body {
+            background-color: var(--scp-black);
+            color: var(--scp-light);
+            line-height: 1.6;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" opacity="0.05"><rect width="100" height="100" fill="none" stroke="white" stroke-width="2"/></svg>');
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(to right, var(--scp-dark), var(--scp-black));
+            border-bottom: 3px solid var(--scp-red);
+            padding: 20px 0;
+            position: relative;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+        }
+        
+        .logo {
+            width: 80px;
+            height: 80px;
+            background-color: var(--scp-red);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            border: 3px solid var(--scp-light);
+        }
+        
+        .logo-text {
+            text-align: center;
+        }
+        
+        .logo-text h1 {
+            font-size: 2.5rem;
+            color: var(--scp-light);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            letter-spacing: 2px;
+        }
+        
+        .logo-text h2 {
+            font-size: 1.2rem;
+            color: var(--scp-red);
+            margin-top: 5px;
+        }
+        
+        nav {
+            margin-top: 15px;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin: 0 15px;
+        }
+        
+        nav ul li a {
+            color: var(--scp-light);
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            border: 1px solid transparent;
+            transition: all 0.3s ease;
+        }
+        
+        nav ul li a:hover {
+            border: 1px solid var(--scp-red);
+            background-color: rgba(139, 0, 0, 0.2);
+        }
+        
+        /* Main Content Styles */
+        .main-content {
+            padding: 40px 0;
+        }
+        
+        .section {
+            margin-bottom: 50px;
+            background-color: var(--scp-dark);
+            padding: 30px;
+            border: 1px solid var(--scp-gray);
+            border-radius: 5px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+        
+        .section h2 {
+            color: var(--scp-red);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--scp-gray);
+            font-size: 1.8rem;
+        }
+        
+        .section h3 {
+            color: var(--venezuela-yellow);
+            margin: 20px 0 10px;
+        }
+        
+        .venezuela-flag {
+            display: flex;
+            height: 20px;
+            margin: 15px 0;
+            border-radius: 3px;
+            overflow: hidden;
+        }
+        
+        .flag-yellow {
+            background-color: var(--venezuela-yellow);
+            flex: 1;
+        }
+        
+        .flag-blue {
+            background-color: var(--venezuela-blue);
+            flex: 1;
+        }
+        
+        .flag-red {
+            background-color: var(--venezuela-red);
+            flex: 1;
+        }
+        
+        .scp-item {
+            background-color: rgba(0,0,0,0.3);
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 5px solid var(--scp-red);
+        }
+        
+        .scp-item h4 {
+            color: var(--scp-red);
+            margin-bottom: 10px;
+        }
+        
+        .scp-class {
+            display: inline-block;
+            padding: 3px 8px;
+            background-color: var(--scp-red);
+            color: white;
+            font-size: 0.8rem;
+            border-radius: 3px;
+            margin-left: 10px;
+        }
+        
+        .classified {
+            background-color: rgba(139, 0, 0, 0.1);
+            padding: 15px;
+            border: 1px dashed var(--scp-red);
+            margin: 15px 0;
+            text-align: center;
+            font-style: italic;
+        }
+        
+        .image-placeholder {
+            background-color: var(--scp-gray);
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 15px 0;
+            border: 1px solid var(--scp-light);
+        }
+        
+        /* Footer Styles */
+        footer {
+            background-color: var(--scp-dark);
+            border-top: 3px solid var(--scp-red);
+            padding: 30px 0;
+            text-align: center;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        
+        .footer-links a {
+            color: var(--scp-light);
+            margin: 0 10px;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        
+        .disclaimer {
+            font-size: 0.8rem;
+            color: var(--scp-gray);
+            margin-top: 20px;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav ul li {
+                margin: 5px 0;
+            }
+            
+            .logo-container {
+                flex-direction: column;
+            }
+            
+            .logo {
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <div class="logo">
+                    <span style="color: white; font-weight: bold; font-size: 1.5rem;">SCP</span>
+                </div>
+                <div class="logo-text">
+                    <h1>FUNDACIÓN SCP</h1>
+                    <h2>DIVISIÓN VENEZUELA - SEGURO, CONTENER, PROTEGER</h2>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="file:///C:/Users/Akatsuki/Downloads/deepseek_html_20251129_6d1db6.html#inicio">INICIO</a></li>
+                    <li><a href="file:///C:/Users/Akatsuki/Downloads/deepseek_html_20251129_6d1db6.html#mision">MISIÓN</a></li>
+                    <li><a href="file:///C:/Users/Akatsuki/Downloads/deepseek_html_20251129_6d1db6.html#scps">SCPs EN VENEZUELA</a></li>
+                    <li><a href="file:///C:/Users/Akatsuki/Downloads/deepseek_html_20251129_6d1db6.html#instalaciones">INSTALACIONES</a></li>
+                    <li><a href="file:///C:/Users/Akatsuki/Downloads/deepseek_html_20251129_6d1db6.html#contacto">CONTACTO SEGURO</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <section id="inicio" class="section">
+                <h2>BIENVENIDO AGENTE</h2>
+                <p>Has accedido al portal interno de la Fundación SCP - División Venezuela. Este sitio contiene información clasificada sobre nuestras operaciones en territorio venezolano.</p>
+                
+                <div class="venezuela-flag">
+                    <div class="flag-yellow"></div>
+                    <div class="flag-blue"></div>
+                    <div class="flag-red"></div>
+                </div>
+                
+                <p>La Fundación SCP opera en Venezuela desde 1958, estableciendo múltiples instalaciones de contención a lo largo del territorio nacional. Nuestra división se especializa en la contención de anomalías relacionadas con fenómenos naturales únicos de la región y artefactos precolombinos con propiedades anómalas.</p>
+                
+                <div class="classified">
+                    ADVERTENCIA: El acceso no autorizado a esta información está estrictamente prohibido y será sancionado de acuerdo con los protocolos de seguridad de la Fundación.
+                </div>
+            </section>
+
+            <section id="mision" class="section">
+                <h2>NUESTRA MISIÓN EN VENEZUELA</h2>
+                <p>La División Venezuela de la Fundación SCP tiene tres objetivos principales:</p>
+                
+                <h3>CONTENCIÓN DE ANOMALÍAS REGIONALES</h3>
+                <p>Venezuela alberga numerosas anomalías únicas, muchas de ellas relacionadas con la biodiversidad excepcional del país y sus ricos yacimientos arqueológicos.</p>
+                
+                <h3>INVESTIGACIÓN DE FENÓMENOS NATURALES ANÓMALOS</h3>
+                <p>Estudiamos eventos como las tormentas eléctricas del Catatumbo, que muestran propiedades anómalas en ciertas condiciones, y posibles conexiones entre los tepuyes y dimensiones alternativas.</p>
+                
+                <h3>COLABORACIÓN CON INSTITUCIONES LOCALES</h3>
+                <p>Mantenemos acuerdos de confidencialidad con varias instituciones científicas y gubernamentales venezolanas para facilitar nuestras operaciones sin revelar la naturaleza de nuestro trabajo.</p>
+            </section>
+
+            <section id="scps" class="section">
+                <h2>SCPs EN VENEZUELA</h2>
+                <p>Estos son algunos de los objetos SCP contenidos actualmente en instalaciones venezolanas:</p>
+                
+                <div class="scp-item">
+                    <h4>SCP-VE-001 - "El Silbón Venezolano" <span class="scp-class">EUCLID</span></h4>
+                    <p>Una entidad humanoide que emite un silbido característico. Según la leyenda, cuenta los huesos de sus víctimas. Cuando el silbido se escucha cerca, indica que está lejos; cuando se escucha lejos, indica que está cerca. Contenido en la Instalación-67 cerca de Los Llanos.</p>
+                </div>
+                
+                <div class="scp-item">
+                    <h4>SCP-VE-015 - "La Piedra Kueka" <span class="scp-class">SAFE</span></h4>
+                    <p>Una piedra de jaspe de 30 toneladas con propiedades geokinéticas. Cuando se canta cerca de ella en pemón, la piedra emite pulsaciones rítmicas que pueden causar microsismos controlados. Actualmente contenida en el Museo de Ciencias de Caracas como parte de un acuerdo de encubrimiento.</p>
+                </div>
+                
+                <div class="scp-item">
+                    <h4>SCP-VE-042 - "Ángel de la Guarda" <span class="scp-class">EUCLID</span></h4>
+                    <p>Una entidad incorpórea que se manifiesta como un ser alado luminoso. Aparece espontáneamente para proteger a niños en situaciones de peligro extremo, pero su intervención suele causar daños colaterales significativos. Contenido mediante protocolos de observación en Maracaibo.</p>
+                </div>
+                
+                <div class="scp-item">
+                    <h4>SCP-VE-087 - "El Dorado" <span class="scp-class">KETER</span></h4>
+                    <p>No es una ciudad, sino un fenómeno dimensional que se manifiesta en diferentes ubicaciones de la Gran Sabana. Quienes entran en contacto con la anomalía experimentan visiones de riqueza infinita que gradualmente consumen su conciencia. Extremadamente peligroso.</p>
+                </div>
+                
+                <div class="classified">
+                    INFORMACIÓN ADICIONAL SOBRE SCPs VENEZOLANOS REQUIERE AUTORIZACIÓN DE NIVEL 3 O SUPERIOR
+                </div>
+            </section>
+
+            <section id="instalaciones" class="section">
+                <h2>INSTALACIONES EN VENEZUELA</h2>
+                
+                <h3>INSTALACIÓN-23 (CARACAS)</h3>
+                <p>Ubicada bajo el Museo de Ciencias Naturales de Caracas. Centro de comando principal para operaciones en la región norte de Venezuela. Especializada en investigación de artefactos anómalos de origen precolombino.</p>
+                
+                <h3>INSTALACIÓN-41 (AMAZONAS)</h3>
+                <p>Ocultada en las profundidades de la Amazonía venezolana. Dedicada a la contención de SCPs biológicos peligrosos y al estudio de ecosistemas anómalos.</p>
+                
+                <h3>INSTALACIÓN-67 (LOS LLANOS)</h3>
+                <p>Diseñada como una hacienda ganadera convencional. Contiene SCPs que requieren grandes extensiones de terreno para su contención segura.</p>
+                
+                <h3>SITIO-VE-88 (SABANA)</h3>
+                <p>Estación de investigación móvil que opera en la Gran Sabana. Monitorea actividad dimensional anómala asociada con los tepuyes.</p>
+                
+                <div class="image-placeholder">
+                    [IMAGEN CLASIFICADA: MAPA DE INSTALACIONES SCP EN VENEZUELA]
+                </div>
+            </section>
+
+            <section id="contacto" class="section">
+                <h2>CONTACTO SEGURO</h2>
+                <p>Para reportar una posible anomalía en territorio venezolano:</p>
+                
+                <ul>
+                    <li>Línea segura: 0800-SCP-VE00 (Solo desde teléfonos autorizados)</li>
+                    <li>Código de emergencia: "Auyantepui" seguido de ubicación y descripción</li>
+                    <li>Puntos de entrega: Museo de Ciencias (Caracas), Estación Biológica Rancho Grande (Maracay), Fundación La Salle (Margarita)</li>
+                </ul>
+                
+                <div class="classified">
+                    TODAS LAS COMUNICACIONES ESTÁN SIENDO MONITOREADAS. CUALQUIER INTENTO DE REVELAR INFORMACIÓN CLASIFICADA RESULTARÁ EN ACCIÓN INMEDIATA.
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="file:///C:/Users/Akatsuki/Downloads/deepseek_html_20251129_6d1db6.html#">Política de Seguridad</a>
+                <a href="file:///C:/Users/Akatsuki/Downloads/deepseek_html_20251129_6d1db6.html#">Protocolos de Contención</a>
+                <a href="file:///C:/Users/Akatsuki/Downloads/deepseek_html_20251129_6d1db6.html#">Directrices de Clasificación</a>
+            </div>
+            <p>FUNDACIÓN SCP - DIVISIÓN VENEZUELA</p>
+            <p class="disclaimer">
+                AVISO: Este sitio es parte de un proyecto de ficción colaborativa. La Fundación SCP no es real y este contenido es creado únicamente con fines de entretenimiento.
+            </p>
+        </div>
+    </footer>
+
+</body></html>
